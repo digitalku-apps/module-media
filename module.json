@@ -1,0 +1,12 @@
+{
+    "name": "media",
+    "title": { "id": "Media", "en": "Media", "ar": "الوسائط" },
+    "description": {
+        "id": "Manajer media: folder, upload, thumbnail/WebP, file publik dan privat, disk lokal atau S3/R2",
+        "en": "Media manager: folders, uploads, thumbnails/WebP, public and private files, local disk or S3/R2",
+        "ar": "مدير الوسائط: مجلدات ورفع وصور مصغرة/WebP وملفات عامة وخاصة على القرص المحلي أو S3/R2"
+    },
+    "version": "0.1.0",
+    "requires": { "core": "^0.1" },
+    "provider": "Digitalku\\Modules\\Media\\MediaServiceProvider"
+}
