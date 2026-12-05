@@ -27,4 +27,4 @@ pemilih (tanpa modul ini: unggah biasa / isi URL). Nilai yang dipilih disimpan s
 Matikan per field dengan `->mediaPicker(false)`. Dari JS: `dk.media.pick((m) => ..., { kind: 'image' })`.
 
 ## Lisensi
-AGPL-3.0-only + syarat atribusi Pasal 7(b). Lihat `LICENSE`.
+AGPL-3.0-only. Lihat `LICENSE`.
