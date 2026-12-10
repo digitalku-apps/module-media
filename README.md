@@ -1,6 +1,6 @@
 # Module Media
 
-The media manager of Digitalku apps, based on `spatie/laravel-medialibrary` (table `dk_media`). Spec: `docs/spec/09-operasional.md` §9.
+The media manager of Digitalku apps, based on `spatie/laravel-medialibrary` (table `dk_media`). Spec: `docs/spec/09-operations.md` §9.
 
 - Nested folders, multi-file upload (drag & drop), search, type filter, grid/list view.
 - A detail drawer: name, alt text per language, size, access, folder, link, **where it is used**.
